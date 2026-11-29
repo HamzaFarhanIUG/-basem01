@@ -187,7 +187,7 @@ class _Register1State extends State<Register1> {
                     ElevatedButton(
                       onPressed: () {},
                       style: ElevatedButton.styleFrom(
-                        backgroundColor: const Color(0xFF3BAEA0), // لون الزر الأخضر
+                        backgroundColor: const Color(0xFF3BAEA0),   
                         padding: const EdgeInsets.symmetric(vertical: 16),
                         shape: RoundedRectangleBorder(
                           borderRadius: BorderRadius.circular(12),
